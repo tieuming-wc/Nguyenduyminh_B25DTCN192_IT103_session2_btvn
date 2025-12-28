@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!----cac thanh phan co trong table-->
+    <table border="1" cellpadding="10" cellspacing="0" width="80%">
+      <!-------tên bảng------->
+      <caption>
+        <strong>Danh sách sinh viên</strong>
+      </caption>
+
+      <!-------tiêu đề bảng----->
+      <thead>
+        <tr>
+          <th>số thứ tự</th>
+          <th>mã sinh viên</th>
+          <th>tên sinh viên</th>
+          <th>Email</th>
+          <th colspan="3">chức năng</th>
+        </tr>
+      </thead>
+      <!----------Thân bảng (dữ liệu của bảng)------>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>SV001</td>
+          <td>Nguyễn Văn A</td>
+          <td>nv@gmail.com</td>
+          <td>
+            <button>chặn</button>
+            <button>sửa</button>
+            <button>Xóa</button>
+          </td>
+        </tr>
+      </tbody>
+      <!------cHÂN bảng- Tính tổng thông tin-->
+      <tfoot>
+        <tr>
+          <th colspan="4">Tổng số sinh viên</th>
+          <th colspan="3">10</th>
+        </tr>
+      </tfoot>
+    </table>
+  </body>
+</html>
